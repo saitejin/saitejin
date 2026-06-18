@@ -4,7 +4,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Full+Stack+Java+Developer;React.js+%7C+Spring+Boot+%7C+MySQL;Core+Java+%7C+RESTful+APIs;Data+Science+%7C+Deep+Learning+%7C+Python;Always+Learning+New+Things!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Full+Stack+Java+Developer;React.js+%7C+Spring+Boot+%7C+MySQL;Core+Java+%7C+RESTful+APIs;Always+Learning+New+Things!" alt="Typing SVG" />
 </p>
 
 ---
