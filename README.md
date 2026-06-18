@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nalajala Sai Teja</h1>
-<h3 align="center">B.Tech CSE - Data Science | Full Stack Java Developer | Data Science Enthusiast</h3>
+<h3 align="center">B.Tech CSE - Data Science | Full Stack Java Developer | </h3>
 
 <br/>
 
@@ -34,7 +34,7 @@
 
 **Cloud :** AWS
 
-**Other Skills :** Python Basics, Data Science, Deep Learning, Data Visualization
+**Other Skills :** Python Basics, Data Science, Deep Learning, Data Visualization (Basics)
 
 ---
 
