@@ -38,14 +38,6 @@
 
 ---
 
-### 🚀 Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Delulu Restaurant Website](https://github.com/saitejin/Delulu-static-restaurant-website) | Static restaurant website with responsive design | HTML, CSS |
-| [Smart Grid Anomaly Detection](https://github.com/saitejin/4-2-Final-Project-Python-Deeplearning) | ConvLSTM model to detect FDI attacks in smart grids | Python, TensorFlow, Streamlit |
-
----
 
 ### 📫 Connect With Me
 
